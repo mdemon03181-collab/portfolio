@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MD. EMON | AI Creator, Video Editor & Web Developer</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --primary: #3b82f6;
+    --accent: #10b981;
+    --border: #334155;
+  }
+  body.light {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #475569;
+    --primary: #2563eb;
+    --accent: #059669;
+    --border: #e2e8f0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+  body { background: var(--bg); color: var(--text); line-height: 1.6; transition: 0.3s; }
+  a { text-decoration: none; color: inherit; }
+  .container { max-width: 1100px; margin: auto; padding: 0 20px; }
+  
+  /* Navbar */
+  nav { background: var(--card); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
+  .nav-inner { display: flex; justify-content: space-between; align-items: center; height: 70px; }
+  .logo { font-size: 22px; font-weight: 800; color: var(--primary); letter-spacing: 1px; }
+  .nav-links { display: flex; gap: 20px; align-items: center; font-weight: 600; font-size: 14px; }
+  .theme-btn { background: var(--primary); color: #fff; border: none; padding: 8px 14px; border-radius: 6px; cursor: pointer; font-weight: 600; }
+
+  /* Hero */
+  .hero { padding: 80px 0 60px; text-align: center; }
+  .badge { display: inline-block; background: rgba(16, 185, 129, 0.15); color: var(--accent); padding: 6px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; margin-bottom: 16px; border: 1px solid var(--accent); }
+  .hero h1 { font-size: 46px; font-weight: 800; margin-bottom: 12px; }
+  .hero h2 { font-size: 20px; color: var(--primary); font-weight: 600; margin-bottom: 20px; }
+  .hero p { max-width: 700px; margin: 0 auto 30px; color: var(--muted); font-size: 16px; }
+  .cta-group { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+  .btn { padding: 12px 26px; border-radius: 8px; font-weight: 700; font-size: 15px; transition: 0.2s; display: inline-flex; align-items: center; gap: 8px; }
+  .btn-primary { background: var(--primary); color: #fff; }
+  .btn-primary:hover { opacity: 0.9; transform: translateY(-2px); }
+  .btn-outline { border: 2px solid var(--border); background: var(--card); }
+  .btn-outline:hover { border-color: var(--primary); }
+
+  /* Sections */
+  section { padding: 60px 0; border-top: 1px solid var(--border); }
+  .sec-title { font-size: 28px; font-weight: 800; margin-bottom: 8px; text-align: center; }
+  .sec-sub { text-align: center; color: var(--muted); margin-bottom: 40px; font-size: 15px; }
+
+  /* Grid Cards */
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 24px; transition: 0.3s; }
+  .card:hover { transform: translateY(-4px); border-color: var(--primary); }
+  .card h3 { font-size: 18px; margin-bottom: 10px; color: var(--primary); }
+  .card p { font-size: 14px; color: var(--muted); }
+
+  /* Tools Pills */
+  .tools-wrap { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+  .tool-pill { background: var(--card); border: 1px solid var(--primary); color: var(--text); padding: 10px 22px; border-radius: 30px; font-weight: 700; font-size: 14px; }
+
+  /* Contact Box */
+  .contact-box { background: var(--card); border: 2px solid var(--primary); border-radius: 16px; padding: 40px; text-align: center; max-width: 750px; margin: auto; }
+  .contact-info { display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; margin-top: 25px; font-weight: 600; }
+
+  footer { text-align: center; padding: 30px; border-top: 1px solid var(--border); color: var(--muted); font-size: 14px; }
+  @media (max-width: 600px) { .hero h1 { font-size: 32px; } .nav-links a { display: none; } }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container nav-inner">
+    <div class="logo">MD. EMON</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#tools">Tools</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-btn" onclick="document.body.classList.toggle('light')">🌓 Theme</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero container">
+  <span class="badge">Available for International Freelancing</span>
+  <h1>Hi, I'm MD. EMON</h1>
+  <h2>AI Content Creator • Video Editor • Front-End Web Developer</h2>
+  <p>M.Sc. in Mathematics from Chittagong College. Combining analytical problem-solving with modern AI tools, video production, and web development to deliver high-impact digital solutions for global clients.</p>
+  <div class="cta-group">
+    <a href="https://wa.me" target="_blank" class="btn btn-primary">💬 Hire Me on WhatsApp</a>
+    <a href="mailto:mdemon03181@gmail.com" class="btn btn-outline">✉️ Send Email</a>
+  </div>
+</header>
+
+<section id="about" class="container">
+  <h2 class="sec-title">About & Education</h2>
+  <p class="sec-sub">Analytical background backed by hands-on digital execution</p>
+  <div class="grid-2">
+    <div class="card">
+      <h3>🎓 Academic Qualification</h3>
+      <p><strong>M.Sc. in Mathematics</strong><br>Chittagong College, Chattogram, Bangladesh<br><br>Strong foundation in logic, data analysis, structured problem-solving, and precision—essential for software development, Excel modeling, and AI prompt engineering.</p>
+    </div>
+    <div class="card">
+      <h3>🚀 Freelancing Focus</h3>
+      <p><strong>Self-Driven & Rapidly Growing Practitioner</strong><br>Target: International Clients (Upwork, Fiverr, Direct)<br><br>Capable of independently executing end-to-end digital projects—from AI-powered promotional videos and voice-overs to responsive websites and e-commerce product designs.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="container">
+  <h2 class="sec-title">Core Services & Skills</h2>
+  <p class="sec-sub">Comprehensive digital media, AI production, and web solutions</p>
+  <div class="grid-3">
+    <div class="card">
+      <h3>🎨 AI Image & Product Design</h3>
+      <p>AI Image Generation & Editing, E-commerce Product Photo Retouching, Background Removal, and Social Media Marketing Banners.</p>
+    </div>
+    <div class="card">
+      <h3>🎬 AI Video & Motion Graphics</h3>
+      <p>AI Video Generation, Short-form & YouTube Video Editing, Smooth Transitions, and Engaging Motion Graphics.</p>
+    </div>
+    <div class="card">
+      <h3>🎙️ AI Voice-Over & Subtitles</h3>
+      <p>Realistic Natural Voice-overs using ElevenLabs, Video Script Writing, and Accurate SRT Subtitle Synchronization.</p>
+    </div>
+    <div class="card">
+      <h3>💻 Web & Software Development</h3>
+      <p>Responsive Website Design using HTML, CSS, and JavaScript, Landing Pages, and Custom Web Utilities.</p>
+    </div>
+    <div class="card">
+      <h3>📊 Data Entry & Microsoft Excel</h3>
+      <p>Accurate Data Processing, Spreadsheet Formatting, Formulas, Data Cleaning, and Administrative Support.</p>
+    </div>
+    <div class="card">
+      <h3>📱 Social Media Branding</h3>
+      <p>High-converting Thumbnails, Ad Creatives, and Visual Content tailored for Facebook, Instagram, and YouTube.</p>
+    </div>
+  </div>
+</section>
+
+<section id="tools" class="container">
+  <h2 class="sec-title">AI & Software Stack</h2>
+  <p class="sec-sub">Modern tools I use to ensure fast turnaround and high quality</p>
+  <div class="tools-wrap">
+    <span class="tool-pill">🤖 ChatGPT</span>
+    <span class="tool-pill">🧠 Claude AI</span>
+    <span class="tool-pill">✨ Google Gemini</span>
+    <span class="tool-pill">🎨 Canva Pro</span>
+    <span class="tool-pill">✂️ CapCut</span>
+    <span class="tool-pill">🔊 ElevenLabs</span>
+    <span class="tool-pill">📑 Gamma AI</span>
+    <span class="tool-pill">📗 MS Excel</span>
+  </div>
+</section>
+
+<section id="projects" class="container">
+  <h2 class="sec-title">Sample Work Showcase</h2>
+  <p class="sec-sub">Examples of projects I can build and deliver for your business</p>
+  <div class="grid-3">
+    <div class="card">
+      <h3>AI Commercial Video Ad</h3>
+      <p>Created a 45-second promotional ad combining AI visuals, ElevenLabs voice-over, CapCut motion graphics, and SRT captions.</p>
+    </div>
+    <div class="card">
+      <h3>E-Commerce Product Pack</h3>
+      <p>Enhanced 30+ product photos with AI studio backgrounds, color correction, and social media ad creatives in Canva.</p>
+    </div>
+    <div class="card">
+      <h3>Interactive Business Web Tools</h3>
+      <p>Built responsive HTML/CSS/JS web applications including dynamic OMR generators, photo print tools, and portfolio sites.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="container">
+  <div class="contact-box">
+    <h2 class="sec-title">Let's Work Together</h2>
+    <p style="color: var(--muted);">Looking for a reliable freelancer for AI content, video editing, or web development? Reach out anytime!</p>
+    <div class="contact-info">
+      <span>📞 +880 1677-283286</span>
+      <span>📧 mdemon03181@gmail.com</span>
+      <span>📍 Chattogram, Bangladesh</span>
+    </div>
+    <div class="cta-group" style="margin-top: 25px;">
+      <a href="https://wa.me" target="_blank" class="btn btn-primary">Message on WhatsApp</a>
+      <a href="mailto:mdemon03181@gmail.com" class="btn btn-outline">Email Me</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 MD. EMON • All Rights Reserved.
+</footer>
+
+</body>
+</html>
